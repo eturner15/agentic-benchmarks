@@ -10,5 +10,5 @@ beartype==0.12.0
 flask
 nltk
 text-generation
-transformers==4.33.2
+transformers==5.0.0rc3
 gdown

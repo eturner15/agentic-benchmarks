@@ -14,7 +14,7 @@ nvidia-nccl-cu12==2.21.5
 nvidia-nvjitlink-cu12==12.4.127
 nvidia-nvtx-cu12==12.4.127
 pandas==2.2.3
-pytest==8.3.5
+pytest==9.0.3
 pytest-json-report==1.5.0
 pytest-metadata==3.1.1
 pytest-timeout==2.3.1
